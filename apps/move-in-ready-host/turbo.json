@@ -1,0 +1,23 @@
+{
+  "extends": ["//"],
+  "$schema": "https://turborepo.com/schema.json",
+  "tasks": {
+    "start": {
+      "outputs": [".expo"],
+      "persistent": true
+    },
+    "ios": {
+      "outputs": [".expo"],
+      "persistent": true
+    },
+    "android": {
+      "outputs": [".expo"],
+      "persistent": true
+    },
+    "web": {
+      "outputs": [".expo/web"],
+      "persistent": true
+    },
+    "lint": {}
+  }
+}

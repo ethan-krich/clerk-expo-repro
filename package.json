@@ -1,0 +1,33 @@
+{
+  "name": "clerk-expo-repro",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "dev": "turbo run dev",
+    "lint": "turbo run lint",
+    "format": "pnpx prettier --write \"**/*.{ts,tsx,md}\"",
+    "check-format": "pnpx prettier",
+    "check-types": "turbo run check-types",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.8.1",
+    "@commitlint/config-conventional": "^19.8.1",
+    "eslint": "^9.36.0",
+    "expo": "^53.0.22",
+    "husky": "^8.0.3",
+    "prettier": "^3.6.2",
+    "prettier-plugin-tailwindcss": "^0.6.14",
+    "turbo": "^2.5.6",
+    "typescript": "5.8.2"
+  },
+  "packageManager": "pnpm@10.17.1",
+  "resolutions": {
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "react-native-ios-utilities": "5.2.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "name": "@repo/backend",
+  "version": "0.0.1",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "convex dev",
+    "setup": "convex dev --until-success",
+    "lint": "eslint",
+    "format": "prettier --write --ignore-unknown ."
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@clerk/backend": "^2.23.2",
+    "@convex-dev/crons": "^0.1.9",
+    "@convex-dev/geospatial": "^0.2.0",
+    "@types/node": "^24.5.2",
+    "convex": "^1.29.0",
+    "convex-helpers": "^0.1.104"
+  },
+  "devDependencies": {
+    "@convex-dev/eslint-plugin": "0.0.1-alpha.4",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "eslint": "catalog:",
+    "prettier": "^3.5.3",
+    "typescript": "5.8.3"
+  }
+}
